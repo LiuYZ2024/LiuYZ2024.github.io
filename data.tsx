@@ -192,10 +192,21 @@ const DATA_EN: Content = {
     {
       title: "GraphChain",
       role: "Co-developer",
-      status: "coming-soon",
-      description: "A knowledge graph platform connecting various domains to foster interdisciplinary learning. Features LLM-powered planning tools.",
+      status: "in-progress",
+      description: "An interdisciplinary knowledge graph platform that connects concepts across domains and helps users explore structured learning paths with AI-assisted planning.",
       techStack: ["React", "Knowledge Graph", "LLM", "Web"],
-      highlights: ["Domain Interconnection", "AI-Powered Learning"]
+      highlights: ["Cross-domain concept graph", "AI-assisted learning paths"],
+      imageUrl: "/images/projects/graphchain.png"
+    },
+    {
+      title: "Promptor",
+      role: "Creator",
+      status: "completed",
+      description: "A local-first prompt operating system for AI coding workflows that turns rough requests into structured prompts, phased workflows, and reusable session context.",
+      github: "https://github.com/LiuYZ2024/Promptor",
+      techStack: ["React", "TypeScript", "IndexedDB", "LLM"],
+      highlights: ["Stage-based prompt workflow", "Session-level prompt refinement", "Local-first memory system"],
+      imageUrl: "/images/projects/promptor.png"
     },
     {
       title: "LUCA",
@@ -340,10 +351,21 @@ const DATA_ZH: Content = {
     {
       title: "GraphChain",
       role: "共同开发者",
-      status: "coming-soon",
-      description: "利用图结构串联各领域的知识平台。结合LLM能力，为用户提供深度学习路径和规划工具，促进跨领域交流。",
+      status: "in-progress",
+      description: "一个利用知识图谱串联不同学科概念的平台，结合 AI 能力帮助用户探索结构化学习路径并进行跨领域关联学习。",
       techStack: ["React", "知识图谱", "LLM", "Web"],
-      highlights: ["跨领域互通", "AI辅助学习"]
+      highlights: ["跨领域概念关联", "AI辅助学习路径"],
+      imageUrl: "/images/projects/graphchain.png"
+    },
+    {
+      title: "Promptor",
+      role: "创建者",
+      status: "completed",
+      description: "一个面向 AI Coding 工作流的本地优先 Prompt Operating System，可将粗糙需求整理为结构化 prompt、阶段化流程与可复用的会话上下文。",
+      github: "https://github.com/LiuYZ2024/Promptor",
+      techStack: ["React", "TypeScript", "IndexedDB", "LLM"],
+      highlights: ["阶段化 Prompt 工作流", "Session 级 Prompt 精炼", "本地优先记忆系统"],
+      imageUrl: "/images/projects/promptor.png"
     },
     {
       title: "LUCA",
