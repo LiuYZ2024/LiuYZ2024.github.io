@@ -3,84 +3,79 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Yaoze Liu | Cinematic Research Portfolio</title>
+    <title>Yaoze Liu | Academic Homepage</title>
     <meta
       name="description"
       content="Yaoze Liu - Undergraduate Researcher & Developer specializing in Embodied AI, Motion Generation, 3D Vision, and Human-Robot Interaction."
     />
     <meta name="author" content="Yaoze Liu" />
-    <meta name="keywords" content="Yaoze Liu, 刘耀泽, Researcher, Developer, Embodied AI, Motion Generation, 3D Vision, Human-Robot Interaction" />
+    <meta
+      name="keywords"
+      content="Yaoze Liu, Liu Yaoze, 刘耀泽, Researcher, Developer, Embodied AI, Motion Generation, 3D Vision, Human-Robot Interaction"
+    />
     <link rel="icon" type="image/png" href="/images/head.png" />
     <link rel="apple-touch-icon" href="/images/head.png" />
-    <link rel="stylesheet" href="/cinematic/styles.css?v=20260525-production-1" />
+    <link rel="stylesheet" href="/academic/styles.css?v=20260614-content-1" />
   </head>
   <body>
-    <div class="cs-page">
-      <div class="cs-progress" aria-hidden="true">
-        <span class="cs-progress__bar"></span>
-      </div>
-
-      <div class="cs-video-stage" aria-hidden="true">
-        <video
-          class="cs-background-video"
-          muted
-          playsinline
-          preload="auto"
-        >
-          <source src="/cinematic/assets/bj-scrub.mp4" type="video/mp4" />
-          <source src="/cinematic/assets/bj-optimized.mp4" type="video/mp4" />
-          <source src="/cinematic/assets/bj.mp4" type="video/mp4" />
-        </video>
-        <div class="cs-video-overlay"></div>
-      </div>
-
-      <header class="cs-nav" data-nav>
-        <a class="cs-nav__brand" href="#top" aria-label="Yaoze Liu home">
-          Yaoze Liu
-        </a>
-        <nav class="cs-nav__links" aria-label="Primary navigation">
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="#top" aria-label="Yaoze Liu homepage">Yaoze Liu</a>
+        <nav class="nav-links" aria-label="Primary navigation">
           <a href="#about">About</a>
           <a href="#research">Research</a>
-          <a href="#work">Projects</a>
+          <a href="#projects">Projects</a>
           <a href="#publications">Publications</a>
           <a href="#contact">Contact</a>
         </nav>
-        <a class="cs-nav__button" href="#contact">Contact</a>
-        <button class="cs-nav__toggle" type="button" data-menu-toggle aria-label="Open navigation">
-          <span></span>
-          <span></span>
-        </button>
-      </header>
-
-      <div class="cs-mobile-menu" data-mobile-menu>
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#work">Projects</a>
-        <a href="#publications">Publications</a>
-        <a href="#contact">Contact</a>
+        <a class="university-mark" href="https://www.sdu.edu.cn/" target="_blank" rel="noreferrer" aria-label="Shandong University">
+          <img src="/images/shandong-university-logo-1024px.png" alt="Shandong University logo" />
+        </a>
       </div>
+    </header>
 
-      <main id="top">
-        <section class="cs-hero cs-snap" data-scene aria-labelledby="hero-title">
-          <div class="cs-hero__content">
-            <p class="cs-kicker cs-reveal">Welcome to my portfolio</p>
-            <h1 id="hero-title" class="cs-hero__title cs-reveal">
-              Yaoze Liu
-            </h1>
-            <p class="cs-name-subtitle cs-reveal">刘耀泽</p>
+    <main id="top" class="page">
+      <section id="about" class="profile-layout" aria-labelledby="profile-name">
+        <aside class="profile-card" aria-label="Profile summary">
+          <img class="portrait" src="/images/head.png" alt="Portrait of Yaoze Liu" />
+          <h1 id="profile-name">Yaoze Liu</h1>
+          <p class="native-name">刘耀泽</p>
+          <p class="profile-title">Undergraduate Researcher &amp; Developer</p>
+          <p class="profile-affiliation">Shandong University (Taishan College)</p>
+
+          <dl class="contact-list">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:lyzle2024@163.com">lyzle2024@163.com</a></dd>
+            </div>
+            <div>
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/LiuYZ2024" target="_blank" rel="noreferrer">LiuYZ2024</a></dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Shandong, China</dd>
+            </div>
+            <div>
+              <dt>Hometown</dt>
+              <dd>Beijing, China</dd>
+            </div>
+          </dl>
+
+          <div class="focus-box">
+            <h2>Research Interests</h2>
+            <ul>
+              <li>Embodied AI</li>
+              <li>Motion Generation</li>
+              <li>3D Vision</li>
+              <li>Human-Robot Interaction</li>
+            </ul>
           </div>
-          <aside class="cs-hero__meta cs-reveal" aria-label="Profile summary">
-            <p>Undergraduate Researcher &amp; Developer</p>
-            <p>Shandong University (Taishan College)</p>
-            <p>Embodied AI / Motion Generation</p>
-            <p>3D Vision / Human-Robot Interaction</p>
-            <p>Hometown: Beijing, China</p>
-          </aside>
-        </section>
+        </aside>
 
-        <section id="about" class="cs-section cs-section--intro cs-snap" data-scene>
-          <div class="cs-section__label cs-reveal">About</div>
-          <div class="cs-section__body cs-reveal">
+        <div class="profile-main">
+          <section class="intro-section" aria-label="Introduction">
+            <p class="eyebrow">Welcome to my portfolio</p>
             <h2>About Me</h2>
             <p>
               I am an optimistic and disciplined undergraduate student at Taishan College,
@@ -89,385 +84,310 @@
               and Human-Robot Interaction. I thrive in collaborative environments and have
               a track record of successful research and engineering projects.
             </p>
-            <div class="cs-facts" aria-label="Profile facts">
-              <div>
-                <span>Focus</span>
-                <strong>Embodied AI</strong>
-              </div>
-              <div>
-                <span>Focus</span>
-                <strong>Motion Generation</strong>
-              </div>
-              <div>
-                <span>Role</span>
-                <strong>Undergraduate Researcher &amp; Developer</strong>
+            <div class="education-list" aria-label="Education">
+              <div class="education-item">
+                <span>2023-2027</span>
+                <strong>Shandong University, Taishan College</strong>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <section id="research" class="cs-section cs-snap" data-scene>
-          <div class="cs-section__label cs-reveal">Research</div>
-          <div class="cs-section__body">
-            <div class="cs-section-heading cs-reveal">
-              <h2>Research Experience</h2>
-              <p>
-                My academic journey exploring the intersection of Human-Computer
-                Interaction, Computer Vision, and Robotics.
-              </p>
+          <section class="content-section" aria-labelledby="highlights-title">
+            <div class="section-heading">
+              <h2 id="highlights-title">Highlights</h2>
             </div>
+            <ol class="news-list">
+              <li>
+                <time datetime="2025">2025</time>
+                <span>Co-author of SymBridge, accepted to SIGGRAPH Asia 2025.</span>
+              </li>
+              <li>
+                <time datetime="2024">Rank 5</time>
+                <span>National finalist in the 5th Jittor Artificial Intelligence Challenge.</span>
+              </li>
+              <li>
+                <time datetime="ongoing">Ongoing</time>
+                <span>Researching real-time long-sequence human-human interaction generation from text.</span>
+              </li>
+            </ol>
+          </section>
+        </div>
+      </section>
 
-            <article class="cs-research-item cs-reveal">
-              <div class="cs-item__index">01</div>
-              <figure class="cs-item-media">
-                <img src="/cinematic/assets/research/symbridge.png" alt="SymBridge research preview" loading="lazy" />
-              </figure>
-              <div class="cs-item__content">
-                <p class="cs-item__meta">Co-Author / SIGGRAPH Asia 2025</p>
-                <h3>
-                  <a href="https://arxiv.org/html/2502.07358v2" target="_blank" rel="noreferrer">
-                    SymBridge: A Human-in-the-Loop Cyber-Physical Interactive System for Adaptive Human-Robot Symbiosis
-                  </a>
-                </h3>
-                <p>
-                  Developed a system enabling real-time Human-in-the-Loop interaction
-                  between real humans and virtual robots in a physical environment using
-                  Augmented Reality (AR).
-                </p>
-                <p>
-                  The project connects a cyber-physical interaction pipeline with Unity
-                  robot control, PHC output motion transmission, model inference
-                  visualization, and voice-controlled interaction through DeepSeek. Its
-                  goal is to make human-robot symbiosis adaptive, observable, and usable
-                  inside an AR-supported physical scene.
-                </p>
-                <ul class="cs-inline-list">
-                  <li>HRI</li>
-                  <li>AR</li>
-                  <li>Unity</li>
-                  <li>Deep Learning</li>
-                </ul>
-              </div>
-            </article>
+      <section id="research" class="content-section wide-section" aria-labelledby="research-title">
+        <div class="section-heading">
+          <h2 id="research-title">Research Experience</h2>
+          <p>My academic journey exploring the intersection of Human-Computer Interaction, Computer Vision, and Robotics.</p>
+        </div>
 
-            <article class="cs-research-item cs-reveal">
-              <div class="cs-item__index">02</div>
-              <figure class="cs-item-media">
-                <video muted playsinline loop preload="metadata" aria-label="Jittor skeleton generation preview">
-                  <source src="/cinematic/assets/research/jittor.mp4" type="video/mp4" />
-                </video>
-              </figure>
-              <div class="cs-item__content">
-                <p class="cs-item__meta">Team Leader / National Finalist (Rank 5)</p>
-                <h3>
-                  <a href="https://github.com/LiuYZ2024/jittor-sduers-jittor_comp_human" target="_blank" rel="noreferrer">
-                    5th Jittor Artificial Intelligence Challenge - Human Skeleton Generation
-                  </a>
-                </h3>
-                <p>
-                  Predicted spatial positions of skeleton nodes and skinning weights for
-                  3D meshes using 3D deep neural networks to achieve high-quality,
-                  drivable 3D skeleton binding.
-                </p>
-                <p>
-                  The system treats skeleton generation as a 3D understanding and rigging
-                  problem: mesh geometry is processed by deep neural networks, Point Cloud
-                  Transformer (PCT) segmentation provides joint-level priors, and a joint
-                  training framework with regularization losses improves stability and
-                  generalization for skinning weight prediction.
-                </p>
-                <ul class="cs-inline-list">
-                  <li>Jittor</li>
-                  <li>3D Vision</li>
-                  <li>Skeleton Rigging</li>
-                </ul>
-              </div>
-            </article>
-
-            <article class="cs-research-item cs-reveal">
-              <div class="cs-item__index">03</div>
-              <figure class="cs-item-media">
-                <video muted playsinline loop preload="metadata" aria-label="Human-human interaction generation preview">
-                  <source src="/cinematic/assets/research/HAI.mp4" type="video/mp4" />
-                </video>
-              </figure>
-              <div class="cs-item__content">
-                <p class="cs-item__meta">First Author / Target AAAI 2027 / In Progress</p>
-                <h3>Real-time Human-Human Interaction Generation from Text</h3>
-                <p>
-                  Working on generating real-time interactions by encoding motions into
-                  tokens using causal-TAE and employing a diffusion-based planner.
-                  Currently in research phase.
-                </p>
-                <p>
-                  The project explores long-sequence, text-conditioned human-human
-                  interaction generation. Its current design uses Inter-X data
-                  preprocessing, motion tokenization with causal-TAE, Transformer decoder
-                  components, and a diffusion planner for controllable interaction
-                  synthesis over extended motion sequences.
-                </p>
-                <ul class="cs-inline-list">
-                  <li>Diffusion Models</li>
-                  <li>Transformers</li>
-                  <li>Motion Generation</li>
-                </ul>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section id="work" class="cs-section cs-snap" data-scene>
-          <div class="cs-section__label cs-reveal">Projects</div>
-          <div class="cs-section__body">
-            <div class="cs-section-heading cs-reveal">
-              <h2>Selected Projects</h2>
-              <p>Engineering work, open-source contributions, and practical applications.</p>
-            </div>
-
-            <div class="cs-work-list">
-              <article class="cs-work-row cs-reveal">
-                <figure class="cs-work-media">
-                  <a href="https://github.com/LiuYZ2024/SDUerHuman" target="_blank" rel="noreferrer" aria-label="Open SDUerHuman repository">
-                    <video muted playsinline loop preload="metadata" aria-label="SDUerHuman project preview">
-                      <source src="/cinematic/assets/projects/SDUerHuman.mp4" type="video/mp4" />
-                    </video>
-                  </a>
-                </figure>
-                <div>
-                  <p class="cs-item__meta">Creator / completed</p>
-                  <h3>
-                    <a href="https://github.com/LiuYZ2024/SDUerHuman" target="_blank" rel="noreferrer">
-                      SDUerHuman Repository
-                    </a>
-                  </h3>
-                </div>
-                <p>
-                  A comprehensive repo for embodied intelligence learning. Recently
-                  integrated 'Skill' capabilities for Agents (e.g. Claude Code) to invoke
-                  scripts automatically.
-                </p>
-                <ul class="cs-inline-list">
-                  <li>PyTorch</li>
-                  <li>SMPL-X</li>
-                  <li>Wis3D</li>
-                  <li>Skill</li>
-                  <li>Agentic Skills Integration</li>
-                  <li>Visualization Tools (Wis3D)</li>
-                  <li>Motion Rep Conversion</li>
-                </ul>
-                <a href="https://github.com/LiuYZ2024/SDUerHuman" target="_blank" rel="noreferrer">GitHub</a>
-              </article>
-
-              <article class="cs-work-row cs-reveal">
-                <figure class="cs-work-media">
-                  <video muted playsinline loop preload="metadata" aria-label="Valentine's Forest Adventure preview">
-                    <source src="/cinematic/assets/projects/forest.mp4" type="video/mp4" />
-                  </video>
-                </figure>
-                <div>
-                  <p class="cs-item__meta">Solo Developer / completed</p>
-                  <h3>Valentine's Forest Adventure</h3>
-                </div>
-                <p>
-                  A 3D adventure game built in Unity. Players navigate a forest, collect
-                  energy orbs, avoid monsters, and unlock the 'Love Gate'.
-                </p>
-                <ul class="cs-inline-list">
-                  <li>Unity</li>
-                  <li>C#</li>
-                  <li>Game Design</li>
-                  <li>3D Environment Design</li>
-                  <li>Pathfinding &amp; Logic</li>
-                  <li>Particle Effects</li>
-                </ul>
-              </article>
-
-              <article class="cs-work-row cs-reveal">
-                <figure class="cs-work-media">
-                  <img src="/cinematic/assets/projects/blog.jpg" alt="Full-Stack Blog Platform preview" loading="lazy" />
-                </figure>
-                <div>
-                  <p class="cs-item__meta">Solo Developer / completed</p>
-                  <h3>Full-Stack Blog Platform</h3>
-                </div>
-                <p>
-                  A modern blog website with user authentication, Markdown support, and
-                  automated tech news crawling/pushing capabilities.
-                </p>
-                <ul class="cs-inline-list">
-                  <li>Vue.js</li>
-                  <li>SpringBoot</li>
-                  <li>MySQL</li>
-                  <li>Auth System</li>
-                  <li>Tech News Crawler</li>
-                </ul>
-              </article>
-
-              <article class="cs-work-row cs-reveal">
-                <figure class="cs-work-media">
-                  <video muted playsinline loop preload="metadata" aria-label="Smart Raspberry Pi Vehicle preview">
-                    <source src="/cinematic/assets/projects/car.mp4" type="video/mp4" />
-                  </video>
-                </figure>
-                <div>
-                  <p class="cs-item__meta">Maker / completed</p>
-                  <h3>Smart Raspberry Pi Vehicle</h3>
-                </div>
-                <p>
-                  Intelligent vehicle with tracking, obstacle avoidance, and gesture
-                  recognition controlled via Android app.
-                </p>
-                <ul class="cs-inline-list">
-                  <li>Raspberry Pi</li>
-                  <li>Android</li>
-                  <li>CV</li>
-                  <li>Gesture Recognition</li>
-                  <li>Hardware Control</li>
-                </ul>
-              </article>
-
-              <article class="cs-work-row cs-reveal">
-                <figure class="cs-work-media">
-                  <img src="/cinematic/assets/projects/graphchain.png" alt="GraphChain project preview" loading="lazy" />
-                </figure>
-                <div>
-                  <p class="cs-item__meta">Co-developer / in-progress</p>
-                  <h3>GraphChain</h3>
-                </div>
-                <p>
-                  An interdisciplinary knowledge graph platform that connects concepts
-                  across domains and helps users explore structured learning paths with
-                  AI-assisted planning.
-                </p>
-                <ul class="cs-inline-list">
-                  <li>React</li>
-                  <li>Knowledge Graph</li>
-                  <li>LLM</li>
-                  <li>Web</li>
-                  <li>Cross-domain concept graph</li>
-                  <li>AI-assisted learning paths</li>
-                </ul>
-              </article>
-
-              <article class="cs-work-row cs-reveal">
-                <figure class="cs-work-media">
-                  <a href="https://github.com/LiuYZ2024/Promptor" target="_blank" rel="noreferrer" aria-label="Open Promptor repository">
-                    <img src="/cinematic/assets/projects/promptor.png" alt="Promptor project preview" loading="lazy" />
-                  </a>
-                </figure>
-                <div>
-                  <p class="cs-item__meta">Creator / completed</p>
-                  <h3>
-                    <a href="https://github.com/LiuYZ2024/Promptor" target="_blank" rel="noreferrer">
-                      Promptor
-                    </a>
-                  </h3>
-                </div>
-                <p>
-                  A local-first prompt operating system for AI coding workflows that turns
-                  rough requests into structured prompts, phased workflows, and reusable
-                  session context.
-                </p>
-                <ul class="cs-inline-list">
-                  <li>React</li>
-                  <li>TypeScript</li>
-                  <li>IndexedDB</li>
-                  <li>LLM</li>
-                  <li>Stage-based prompt workflow</li>
-                  <li>Session-level prompt refinement</li>
-                  <li>Local-first memory system</li>
-                </ul>
-                <a href="https://github.com/LiuYZ2024/Promptor" target="_blank" rel="noreferrer">GitHub</a>
-              </article>
-
-              <article class="cs-work-row cs-work-row--text-only cs-reveal">
-                <div>
-                  <p class="cs-item__meta">Co-developer / coming-soon</p>
-                  <h3>LUCA</h3>
-                </div>
-                <p>
-                  An Agent workflow system dedicated to realizing proactive online service
-                  agents.
-                </p>
-                <ul class="cs-inline-list">
-                  <li>LLM Agents</li>
-                  <li>Workflow Automation</li>
-                  <li>Python</li>
-                  <li>Proactive Service</li>
-                  <li>Agentic Workflow</li>
-                </ul>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section id="publications" class="cs-section cs-snap" data-scene>
-          <div class="cs-section__label cs-reveal">Publications</div>
-          <div class="cs-section__body">
-            <div class="cs-section-heading cs-reveal">
-              <h2>Publications &amp; Recognition</h2>
-              <p>Research outputs and challenge results listed from the existing homepage.</p>
-            </div>
-
-            <div class="cs-publication-list">
-              <article class="cs-publication-row cs-reveal">
-                <span>2025</span>
-                <h3>
-                  SymBridge: A Human-in-the-Loop Cyber-Physical Interactive System for Adaptive Human-Robot Symbiosis
-                </h3>
-                <p>SIGGRAPH Asia 2025 / Co-Author</p>
-                <a href="https://arxiv.org/html/2502.07358v2" target="_blank" rel="noreferrer">Paper</a>
-              </article>
-
-              <article class="cs-publication-row cs-reveal">
-                <span>Rank 5</span>
-                <h3>5th Jittor Artificial Intelligence Challenge - Human Skeleton Generation</h3>
-                <p>National Finalist / Team Leader</p>
-                <a href="https://github.com/LiuYZ2024/jittor-sduers-jittor_comp_human" target="_blank" rel="noreferrer">Repo</a>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section class="cs-section cs-section--extras cs-snap" data-scene>
-          <div class="cs-section__label cs-reveal">Beyond</div>
-          <div class="cs-section__body">
-            <div class="cs-two-column">
-              <div class="cs-reveal">
-                <h2>Student Work</h2>
-                <ul class="cs-detail-list">
-                  <li>Sports Committee Member, Taishan College</li>
-                  <li>Study Committee Member (CS Track)</li>
-                </ul>
-              </div>
-              <div class="cs-reveal">
-                <h2>Sports &amp; Hobbies</h2>
-                <ul class="cs-detail-list">
-                  <li>Badminton Singles Champion, College of CS</li>
-                  <li>5-a-side Soccer Champion, Shandong University</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <footer id="contact" class="cs-contact cs-snap" data-scene>
-          <div class="cs-contact__inner cs-reveal">
-            <p class="cs-kicker">Let's Connect</p>
-            <h2>Yaoze Liu</h2>
-            <p class="cs-name-subtitle">刘耀泽</p>
-            <div class="cs-contact__links">
-              <a class="cs-contact__email" href="mailto:lyzle2024@163.com">lyzle2024@163.com</a>
-              <a href="https://github.com/LiuYZ2024" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-            <p class="cs-footer-note">
-              &copy; 2026 Yaoze Liu. All rights reserved. Built with static HTML, CSS, and JavaScript.
+        <article class="research-row">
+          <figure class="media-thumb">
+            <img src="/cinematic/assets/research/symbridge.png" alt="SymBridge research preview" loading="lazy" />
+          </figure>
+          <div class="item-body">
+            <p class="item-meta">Co-Author / SIGGRAPH Asia 2025</p>
+            <h3>
+              <a href="https://arxiv.org/html/2502.07358v2" target="_blank" rel="noreferrer">
+                SymBridge: A Human-in-the-Loop Cyber-Physical Interactive System for Adaptive Human-Robot Symbiosis
+              </a>
+            </h3>
+            <p>
+              Developed a system enabling real-time Human-in-the-Loop interaction between
+              real humans and virtual robots in a physical environment using Augmented
+              Reality (AR).
             </p>
+            <p>
+              The project connects a cyber-physical interaction pipeline with Unity robot
+              control, PHC output motion transmission, model inference visualization, and
+              voice-controlled interaction through DeepSeek. Its goal is to make human-robot
+              symbiosis adaptive, observable, and usable inside an AR-supported physical scene.
+            </p>
+            <p class="tags">HRI · AR · Unity · Deep Learning</p>
           </div>
-        </footer>
-      </main>
-    </div>
+        </article>
 
-    <script src="/cinematic/script.js?v=20260525-production-1"></script>
+        <article class="research-row">
+          <figure class="media-thumb">
+            <video autoplay muted playsinline loop preload="metadata" aria-label="Jittor skeleton generation preview">
+              <source src="/cinematic/assets/research/jittor.mp4" type="video/mp4" />
+            </video>
+          </figure>
+          <div class="item-body">
+            <p class="item-meta">Team Leader / National Finalist, Rank 5</p>
+            <h3>
+              <a
+                href="https://github.com/LiuYZ2024/jittor-sduers-jittor_comp_human"
+                target="_blank"
+                rel="noreferrer"
+              >
+                5th Jittor Artificial Intelligence Challenge - Human Skeleton Generation
+              </a>
+            </h3>
+            <p>
+              Predicted spatial positions of skeleton nodes and skinning weights for 3D
+              meshes using 3D deep neural networks to achieve high-quality, drivable 3D
+              skeleton binding.
+            </p>
+            <p>
+              The system treats skeleton generation as a 3D understanding and rigging
+              problem: mesh geometry is processed by deep neural networks, Point Cloud
+              Transformer (PCT) segmentation provides joint-level priors, and a joint
+              training framework with regularization losses improves stability and
+              generalization for skinning weight prediction.
+            </p>
+            <p class="tags">Jittor · 3D Vision · Skeleton Rigging</p>
+          </div>
+        </article>
+
+        <article class="research-row">
+          <figure class="media-thumb">
+            <video autoplay muted playsinline loop preload="metadata" aria-label="Human-human interaction generation preview">
+              <source src="/cinematic/assets/research/HAI.mp4" type="video/mp4" />
+            </video>
+          </figure>
+          <div class="item-body">
+            <p class="item-meta">First Author / Target AAAI 2027 / In Progress</p>
+            <h3>Real-time Human-Human Interaction Generation from Text</h3>
+            <p>
+              Working on generating real-time interactions by encoding motions into tokens
+              using causal-TAE and employing a diffusion-based planner. Currently in
+              research phase.
+            </p>
+            <p>
+              The project explores long-sequence, text-conditioned human-human interaction
+              generation. Its current design uses Inter-X data preprocessing, motion
+              tokenization with causal-TAE, Transformer decoder components, and a diffusion
+              planner for controllable interaction synthesis over extended motion sequences.
+            </p>
+            <p class="tags">Diffusion Models · Transformers · Motion Generation</p>
+          </div>
+        </article>
+      </section>
+
+      <section id="projects" class="content-section wide-section" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">Selected Projects</h2>
+          <p>Engineering work, open-source contributions, and practical applications.</p>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card">
+            <figure class="project-media">
+              <a href="https://github.com/LiuYZ2024/SDUerHuman" target="_blank" rel="noreferrer" aria-label="Open SDUerHuman repository">
+                <video autoplay muted playsinline loop preload="metadata" aria-label="SDUerHuman project preview">
+                  <source src="/cinematic/assets/projects/SDUerHuman.mp4" type="video/mp4" />
+                </video>
+              </a>
+            </figure>
+            <div class="project-copy">
+              <p class="item-meta">Creator / completed</p>
+              <h3><a href="https://github.com/LiuYZ2024/SDUerHuman" target="_blank" rel="noreferrer">SDUerHuman Repository</a></h3>
+              <p>
+                A comprehensive repo for embodied intelligence learning. Recently
+                integrated "Skill" capabilities for Agents (e.g. Claude Code) to invoke
+                scripts automatically.
+              </p>
+              <p class="tags">PyTorch · SMPL-X · Wis3D · Skill · Agentic Skills Integration · Visualization Tools · Motion Rep Conversion</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <figure class="project-media">
+              <video autoplay muted playsinline loop preload="metadata" aria-label="Valentine's Forest Adventure preview">
+                <source src="/cinematic/assets/projects/forest.mp4" type="video/mp4" />
+              </video>
+            </figure>
+            <div class="project-copy">
+              <p class="item-meta">Solo Developer / completed</p>
+              <h3>Valentine's Forest Adventure</h3>
+              <p>
+                A 3D adventure game built in Unity. Players navigate a forest, collect
+                energy orbs, avoid monsters, and unlock the "Love Gate".
+              </p>
+              <p class="tags">Unity · C# · Game Design · 3D Environment Design · Pathfinding &amp; Logic · Particle Effects</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <figure class="project-media">
+              <img src="/cinematic/assets/projects/blog.jpg" alt="Full-Stack Blog Platform preview" loading="lazy" />
+            </figure>
+            <div class="project-copy">
+              <p class="item-meta">Solo Developer / completed</p>
+              <h3>Full-Stack Blog Platform</h3>
+              <p>
+                A modern blog website with user authentication, Markdown support, and
+                automated tech news crawling/pushing capabilities.
+              </p>
+              <p class="tags">Vue.js · SpringBoot · MySQL · Auth System · Tech News Crawler</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <figure class="project-media">
+              <video autoplay muted playsinline loop preload="metadata" aria-label="Smart Raspberry Pi Vehicle preview">
+                <source src="/cinematic/assets/projects/car.mp4" type="video/mp4" />
+              </video>
+            </figure>
+            <div class="project-copy">
+              <p class="item-meta">Maker / completed</p>
+              <h3>Smart Raspberry Pi Vehicle</h3>
+              <p>
+                Intelligent vehicle with tracking, obstacle avoidance, and gesture
+                recognition controlled via Android app.
+              </p>
+              <p class="tags">Raspberry Pi · Android · CV · Gesture Recognition · Hardware Control</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <figure class="project-media">
+              <img src="/cinematic/assets/projects/graphchain.png" alt="GraphChain project preview" loading="lazy" />
+            </figure>
+            <div class="project-copy">
+              <p class="item-meta">Co-developer / in-progress</p>
+              <h3>GraphChain</h3>
+              <p>
+                An interdisciplinary knowledge graph platform that connects concepts
+                across domains and helps users explore structured learning paths with
+                AI-assisted planning.
+              </p>
+              <p class="tags">React · Knowledge Graph · LLM · Web · Cross-domain concept graph · AI-assisted learning paths</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <figure class="project-media">
+              <a href="https://github.com/LiuYZ2024/Promptor" target="_blank" rel="noreferrer" aria-label="Open Promptor repository">
+                <img src="/cinematic/assets/projects/promptor.png" alt="Promptor project preview" loading="lazy" />
+              </a>
+            </figure>
+            <div class="project-copy">
+              <p class="item-meta">Creator / completed</p>
+              <h3><a href="https://github.com/LiuYZ2024/Promptor" target="_blank" rel="noreferrer">Promptor</a></h3>
+              <p>
+                A local-first prompt operating system for AI coding workflows that turns
+                rough requests into structured prompts, phased workflows, and reusable
+                session context.
+              </p>
+              <p class="tags">React · TypeScript · IndexedDB · LLM · Stage-based prompt workflow · Session-level prompt refinement · Local-first memory system</p>
+            </div>
+          </article>
+
+          <article class="project-card project-card--text-only">
+            <div class="project-copy">
+              <p class="item-meta">Co-developer / coming-soon</p>
+              <h3>LUCA</h3>
+              <p>An Agent workflow system dedicated to realizing proactive online service agents.</p>
+              <p class="tags">LLM Agents · Workflow Automation · Python · Proactive Service · Agentic Workflow</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="publications" class="content-section wide-section" aria-labelledby="publications-title">
+        <div class="section-heading">
+          <h2 id="publications-title">Publications &amp; Recognition</h2>
+          <p>Research outputs and challenge results listed from the existing homepage.</p>
+        </div>
+        <div class="publication-list">
+          <article class="publication-row">
+            <span class="year">2025</span>
+            <div>
+              <h3>SymBridge: A Human-in-the-Loop Cyber-Physical Interactive System for Adaptive Human-Robot Symbiosis</h3>
+              <p>SIGGRAPH Asia 2025 / Co-Author</p>
+            </div>
+            <a href="https://arxiv.org/html/2502.07358v2" target="_blank" rel="noreferrer">Paper</a>
+          </article>
+          <article class="publication-row">
+            <span class="year">Rank 5</span>
+            <div>
+              <h3>5th Jittor Artificial Intelligence Challenge - Human Skeleton Generation</h3>
+              <p>National Finalist / Team Leader</p>
+            </div>
+            <a
+              href="https://github.com/LiuYZ2024/jittor-sduers-jittor_comp_human"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Repo
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section wide-section two-column" aria-label="Additional information">
+        <div>
+          <div class="section-heading">
+            <h2>Student Work</h2>
+          </div>
+          <ul class="compact-list">
+            <li>Sports Committee Member, Taishan College</li>
+            <li>Study Committee Member (CS Track)</li>
+          </ul>
+        </div>
+        <div>
+          <div class="section-heading">
+            <h2>Sports &amp; Hobbies</h2>
+          </div>
+          <ul class="compact-list">
+            <li>Badminton Singles Champion, College of CS</li>
+            <li>5-a-side Soccer Champion, Shandong University</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div>
+        <strong>Yaoze Liu</strong>
+        <span>刘耀泽</span>
+        <span>Undergraduate Researcher &amp; Developer</span>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:lyzle2024@163.com">Email</a>
+        <a href="https://github.com/LiuYZ2024" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </footer>
   </body>
 </html>
